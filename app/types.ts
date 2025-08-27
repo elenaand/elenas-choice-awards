@@ -15,5 +15,7 @@ export interface Category {
 
 export interface YearInReview {
   name: string;
+  bookCount: number;
+  year: number;
   categories: Category[];
 }

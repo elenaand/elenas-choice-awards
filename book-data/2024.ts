@@ -115,7 +115,7 @@ const fantasyAdultParanormalBooks = [
     title: "Can’t Spell Treason Without Tea",
     author: "",
     rating: 3.75,
-    cover: "/covers/cstwt",
+    cover: "/covers/cstwt.png",
     winner: false,
   },
   {
@@ -216,13 +216,15 @@ const fantasyAdultBooks = [
     title: "Mistborn: Secret History",
     author: "Brandon Sanderson",
     rating: 4.25,
-    cover: "/covers/arcanum-unbounded.png",
+    cover: "/covers/msh.png",
     winner: false,
   },
 ];
 
 export const yearInReview: YearInReview = {
   name: "Elena",
+  bookCount: 21,
+  year: 2024,
   categories: [
     {
       name: "Non-fiction & poetry",
@@ -231,7 +233,7 @@ export const yearInReview: YearInReview = {
       books: nonFictionAndPoetryBooks,
     },
     {
-      name: "Ikke norsk eller amerikanske forfatter",
+      name: "Ikke fra norge eller USA",
       pathName: "non-no-am-authors",
       id: "2",
       books: nonNorwegianOrAmericanBooks,

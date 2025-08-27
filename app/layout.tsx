@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
+import Image from "next/image";
+import { yearInReview } from "@/book-data/2024";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,10 +28,35 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased font-[family-name:var(--font-geist-sans)]`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased font-[family-name:var(--font-geist-sans)] w-full`}
       >
+        <Header />
         {children}
       </body>
     </html>
   );
 }
+
+const Header = () => {
+  return (
+    <header className="w-full flex justify-center">
+      <div className="flex justify-between w-full max-w-7xl py-4 px-4 sm:px-8 ">
+        <Link
+          className="text-lg sm:text-2xl font-extrabold text-red hover:underline hover:decoration-2 hover:decoration-blue"
+          href="/"
+        >
+          {yearInReview.name}´s Readers Choice 2024
+        </Link>
+        <Link
+          className="hover:underline hover:decoration-2 hover:decoration-red"
+          href="https://www.instagram.com/boknerdno/"
+          no-referrer="true"
+          target="_blank"
+          aria-label="Link to instagram"
+        >
+          <Image src="/instagram.png" width={20} height={20} alt="instagram" />
+        </Link>
+      </div>
+    </header>
+  );
+};
