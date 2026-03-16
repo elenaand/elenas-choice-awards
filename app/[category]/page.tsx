@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
-import { yearInReview } from "../../book-data/2024";
+import { yearInReview2024 } from "../../book-data/2024";
 import { Book } from "../types";
 import { getCategoryByPathName, getWinnerOfCategory } from "../utils";
 
@@ -15,7 +15,7 @@ export default async function Page({
 }) {
   const categoryPathName = (await params).category;
 
-  const category = getCategoryByPathName(yearInReview, categoryPathName);
+  const category = getCategoryByPathName(yearInReview2024, categoryPathName);
 
   if (!category) {
     return <h1>Fant ikke kategorien</h1>;

@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Link from "next/link";
 import Image from "next/image";
-import { yearInReview } from "@/book-data/2024";
+import { yearInReview2024 } from "@/book-data/2024";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -45,7 +45,7 @@ const Header = () => {
           className="text-lg sm:text-2xl font-extrabold text-red hover:underline hover:decoration-2 hover:decoration-blue"
           href="/"
         >
-          {yearInReview.name}´s Readers Choice 2024
+          {yearInReview2024.name}´s Readers Choice 2024
         </Link>
         <Link
           className="hover:underline hover:decoration-2 hover:decoration-red"

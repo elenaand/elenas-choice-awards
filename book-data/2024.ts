@@ -221,7 +221,7 @@ const fantasyAdultBooks = [
   },
 ];
 
-export const yearInReview: YearInReview = {
+export const yearInReview2024: YearInReview = {
   name: "Elena",
   bookCount: 21,
   year: 2024,
